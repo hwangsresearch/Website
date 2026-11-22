@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { contact } from "@/lib/data";
 
@@ -6,9 +7,12 @@ export function Footer() {
     <footer className="bg-ink text-ivory">
       <div className="max-w-6xl mx-auto px-6 lg:px-10 pt-20 pb-10">
         <div className="flex flex-wrap items-end justify-between gap-12">
-          <div>
-            <div className="font-serif text-4xl font-light tracking-tight">Hwang&apos;s Research</div>
-            <div className="caps text-brass mt-3">Independent Laboratory · Est. 2025</div>
+          <div className="flex items-center gap-5">
+            <Image src="/logo.png" alt="" width={64} height={64} className="rounded-full shrink-0" />
+            <div>
+              <div className="font-serif text-4xl font-light tracking-tight">Hwang&apos;s Research</div>
+              <div className="caps text-brass mt-3">Independent Laboratory · Est. 2025</div>
+            </div>
           </div>
           <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm text-ivory/75">
             <li>
