@@ -164,7 +164,7 @@ export const team: Member[] = [
     id: "sunjun-hwang",
     name: "Sunjun Hwang",
     role: "Founder",
-    avatar: "/sunjun-hwang-portrait.png",
+    avatar: "/sunjun-hwang.jpg",
     bio: "Founded Hwang's Research in 2025 and sets its research direction, working on federated learning across heterogeneous models, Mamba-based autonomous driving, topological analysis of genomic data, and quantum simulation. First author on all of the laboratory's papers to date.",
     areas: ["Federated Learning", "Autonomous Driving", "Computational Biology", "Quantum Computing"],
     links: [
