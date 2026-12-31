@@ -146,7 +146,7 @@ export default function Home() {
           <h2 className="font-serif font-light text-5xl lg:text-6xl tracking-tight mb-16">
             The researchers.
           </h2>
-          <div className="grid gap-16 sm:grid-cols-2 sm:gap-12 max-w-2xl">
+          <div className="grid gap-16 sm:grid-cols-2 sm:gap-12 max-w-[280px] sm:max-w-xl">
             {team.map((m) => (
               <Link key={m.id} href={`/team#${m.id}`} className="group block">
                 <div className="relative aspect-[4/5] overflow-hidden bg-ink/5">
@@ -154,7 +154,7 @@ export default function Home() {
                     src={m.avatar}
                     alt={m.name}
                     fill
-                    sizes="(min-width: 640px) 320px, 100vw"
+                    sizes="280px"
                     className="object-cover object-top grayscale contrast-[1.05] transition duration-[1.2s] group-hover:grayscale-0 group-hover:scale-[1.02]"
                   />
                 </div>

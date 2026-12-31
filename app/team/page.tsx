@@ -26,12 +26,12 @@ export default function TeamPage() {
             className="scroll-mt-28 grid gap-10 md:grid-cols-12 md:gap-14 py-16 border-t border-ink/15 first:border-t-0"
           >
             <div className="md:col-span-4">
-              <div className="relative aspect-[4/5] max-w-[280px] overflow-hidden bg-ink/5">
+              <div className="relative aspect-[4/5] max-w-[240px] overflow-hidden bg-ink/5">
                 <Image
                   src={m.avatar}
                   alt={m.name}
                   fill
-                  sizes="280px"
+                  sizes="240px"
                   className="object-cover object-top grayscale contrast-[1.05]"
                 />
               </div>
